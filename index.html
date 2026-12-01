@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résidence Georges VI — Appartements hôteliers à Samandin, Ouagadougou</title>
+<meta name="description" content="Résidence Georges VI, appartements hôteliers à Samandin, Ouagadougou : 12 unités avec cuisine, climatisation, Wi-Fi gratuit, terrasse. Réservation directe, sans commission.">
+<meta name="theme-color" content="#123B2F">
+<meta property="og:title" content="Résidence Georges VI — Samandin, Ouagadougou">
+<meta property="og:description" content="Douze appartements hôteliers avec cuisine, à Samandin. Réservation directe.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#123B2F;--forest-d:#0B2A21;--ochre:#D9A129;--cream:#F7F4EC;--paper:#FFFDF8;--ink:#1B1A16;--muted:#6B6A60;--line:rgba(27,26,22,.14)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;font-size:16.5px;line-height:1.68;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;margin:0;line-height:1.03;letter-spacing:-.01em}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--ochre);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;font-family:"Manrope";font-weight:600;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn:hover{transform:translateY(-2px)}
+.b-forest{background:var(--forest);color:#fff}
+.b-ochre{background:var(--ochre);color:#241c00}
+.b-out{border-color:var(--forest);color:var(--forest)}
+.b-out:hover{background:var(--forest);color:#fff}
+
+header{position:sticky;top:0;z-index:40;background:rgba(247,244,236,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:"Cormorant Garamond";font-size:23px;font-weight:600;letter-spacing:.02em}
+.brand span{font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.03em;color:var(--ink);opacity:.8}
+nav a:hover{opacity:1;color:var(--forest)}
+.burger{display:none;background:none;border:0;padding:6px;cursor:pointer}
+.burger i{display:block;width:22px;height:1.5px;background:var(--ink);margin:5px 0}
+.mob{position:fixed;inset:0;background:var(--forest);z-index:39;display:none;flex-direction:column;justify-content:center;padding:34px}
+.mob.on{display:flex}
+.mob a{color:#fff;font-family:"Cormorant Garamond";font-size:32px;text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,42,33,.35) 0%,rgba(11,42,33,.15) 35%,rgba(11,42,33,.88) 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:64px;padding-top:120px}
+.hero h1{font-size:clamp(44px,7vw,92px);max-width:15ch}
+.hero h1 em{font-style:italic;color:var(--ochre)}
+.hero p{max-width:46ch;margin:22px 0 30px;font-size:17px;color:rgba(255,255,255,.9)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.badges b{color:var(--ochre);font-size:15px;letter-spacing:0;text-transform:none;font-family:"Cormorant Garamond";margin-right:6px}
+
+.strip{background:var(--forest);color:#fff;padding:26px 0}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.strip div{font-size:13px;letter-spacing:.04em;color:rgba(255,255,255,.85)}
+.strip b{display:block;font-family:"Cormorant Garamond";font-size:22px;color:#fff;margin-bottom:2px}
+
+section{padding:100px 0}
+.h2{font-size:clamp(34px,4.6vw,60px);margin-top:14px}
+.lead{color:var(--muted);max-width:58ch;margin-top:18px}
+
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about figure{margin:0}
+.about figcaption{font-size:12px;color:var(--muted);margin-top:10px;letter-spacing:.04em}
+.about img{width:100%;height:520px;object-fit:cover}
+.about p{color:var(--muted)}
+.pull{border-left:2px solid var(--ochre);padding-left:22px;margin:26px 0;font-family:"Cormorant Garamond";font-size:24px;line-height:1.35;color:var(--forest)}
+
+.rooms{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px}
+.rcard{border:1px solid var(--line);background:var(--cream);display:flex;flex-direction:column}
+.rcard img{height:300px;width:100%;object-fit:cover}
+.rcard .in{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+.rcard h3{font-size:30px}
+.rcard p{color:var(--muted);font-size:15px;margin:10px 0 16px}
+.rcard ul{margin:0 0 20px;padding:0;list-style:none;font-size:13px;color:var(--forest);display:flex;flex-wrap:wrap;gap:6px 14px}
+.rcard ul li:before{content:"— "}
+.rcard .btn{margin-top:auto;align-self:flex-start}
+.price{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+
+.equip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:44px;border:1px solid var(--line)}
+.equip div{background:var(--cream);padding:28px}
+.equip b{display:block;font-family:"Cormorant Garamond";font-size:21px;margin-bottom:6px}
+.equip p{margin:0;font-size:14px;color:var(--muted)}
+
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:44px}
+.gal button{border:0;padding:0;background:none;cursor:zoom-in;overflow:hidden;height:230px}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal button:hover img{transform:scale(1.05)}
+.gal .tall{grid-row:span 2;height:auto}
+.lb{position:fixed;inset:0;background:rgba(8,26,20,.96);display:none;place-items:center;z-index:100}
+.lb.on{display:grid}
+.lb img{max-width:92vw;max-height:86vh}
+.lb button{position:absolute;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:18px}
+.lb .x{top:22px;right:22px}.lb .p{left:22px;top:50%}.lb .n{right:22px;top:50%}
+
+.avis{background:var(--forest);color:#fff}
+.avis .eyebrow{color:var(--ochre)}
+.avisgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:30px}
+.note{font-family:"Cormorant Garamond";font-size:96px;line-height:.85}
+.note small{display:block;font-family:"Manrope";font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.7;margin-top:16px}
+.bars{display:grid;gap:10px;margin-top:10px}
+.bar{display:grid;grid-template-columns:34px 1fr 30px;gap:12px;align-items:center;font-size:12.5px}
+.bar .t{height:5px;background:rgba(255,255,255,.18)}
+.bar .t i{display:block;height:100%;background:var(--ochre);width:0;transition:width 1s}
+.avis p{font-size:13.5px;opacity:.78;margin-top:22px}
+
+.book{background:var(--paper);border:1px solid var(--line);padding:46px;margin-top:40px}
+.form{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:end}
+.f{display:grid;gap:7px}
+.f label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.f input,.f select{font-family:"Manrope";font-size:15px;padding:12px;border:1px solid var(--line);background:var(--cream);color:var(--ink)}
+.f input:focus,.f select:focus{outline:none;border-color:var(--forest)}
+.note-b{font-size:13px;color:var(--muted);margin:16px 0 0}
+
+.faq{max-width:820px;margin:40px auto 0}
+.q{border-bottom:1px solid var(--line)}
+.q button{width:100%;background:none;border:0;padding:22px 0;display:flex;justify-content:space-between;gap:16px;text-align:left;font-family:"Cormorant Garamond";font-size:22px;color:var(--ink);cursor:pointer}
+.q .pm{font-family:"Manrope";font-size:16px;color:var(--ochre);transition:.25s;flex:0 0 auto}
+.q.on .pm{transform:rotate(45deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .35s}
+.q .a p{margin:0 0 22px;color:var(--muted);font-size:15px}
+
+.access{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px}
+.card{background:var(--paper);border:1px solid var(--line);padding:34px}
+.row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line);font-size:14.5px}
+.row:first-child{border-top:0}
+.row dt{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.row dd{margin:0}
+.dark{background:var(--forest);color:#fff;padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.dark b{font-family:"Cormorant Garamond";font-size:26px}
+
+footer{background:var(--forest-d);color:rgba(255,255,255,.7);padding:56px 0 30px;font-size:14px}
+.fc{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px}
+footer b{color:#fff;font-family:"Cormorant Garamond";font-size:20px;display:block;margin-bottom:10px}
+footer a{text-decoration:none;color:rgba(255,255,255,.92)}
+footer a:hover{color:var(--ochre)}
+.legal{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:12px;opacity:.62;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;gap:8px;padding:10px;background:rgba(11,42,33,.97)}
+.sticky a{flex:1;text-align:center;padding:13px;text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.sticky .w{background:var(--ochre);color:#241c00}
+.sticky .t{border:1px solid rgba(255,255,255,.4);color:#fff}
+
+.rv{opacity:0;transform:translateY(20px);transition:.8s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+ nav{display:none}.burger{display:block}
+ .hero .w{padding-top:80px;padding-bottom:46px}
+ .strip .w{grid-template-columns:1fr 1fr;gap:16px}
+ .about{grid-template-columns:1fr;gap:30px}
+ .about img{height:340px}
+ .rgrid{grid-template-columns:1fr}
+ .equip{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr}
+ .gal .tall{grid-row:auto;height:230px}
+ .avisgrid{grid-template-columns:1fr;gap:30px}
+ .form{grid-template-columns:1fr 1fr}
+ .form .btn{grid-column:span 2}
+ .access{grid-template-columns:1fr}
+ .fc{grid-template-columns:1fr}
+ .book{padding:26px}
+ .sticky{display:flex}
+ body{padding-bottom:68px}
+ section{padding:66px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="w hd">
+    <a class="brand" href="#top"><b>Résidence Georges VI</b><span>Samandin · Ouagadougou</span></a>
+    <nav>
+      <a href="#residence">La résidence</a>
+      <a href="#appartements">Appartements</a>
+      <a href="#services">Services</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#acces">Accès</a>
+    </nav>
+    <a class="btn b-forest" href="#reserver">Réserver</a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<div class="mob" id="mob">
+  <a href="#residence">La résidence</a>
+  <a href="#appartements">Appartements</a>
+  <a href="#services">Services</a>
+  <a href="#galerie">Galerie</a>
+  <a href="#acces">Accès</a>
+  <a href="#reserver" style="color:var(--ochre)">Réserver</a>
+</div>
+
+<div class="hero" id="top">
+  <img src="img/hero.jpg" alt="Façade de la Résidence Georges VI à Samandin">
+  <div class="w">
+    <span class="eyebrow" style="color:var(--ochre)">Appartements hôteliers · Samandin</span>
+    <h1 style="margin-top:18px">Onze nuits<br>ou un <em>mois</em>.</h1>
+    <p>Douze appartements avec cuisine, à Samandin. Pour un séjour de passage comme pour une mission de plusieurs semaines, on s'y installe vraiment.</p>
+    <div class="cta">
+      <a class="btn b-ochre" href="#reserver">Demander un appartement</a>
+      <a class="btn" style="border-color:rgba(255,255,255,.55);color:#fff" href="#appartements">Voir les appartements</a>
+    </div>
+    <div class="badges">
+      <span><b>4,4</b>18 avis Google</span>
+      <span><b>12</b>appartements</span>
+      <span><b>Oui</b>cuisine équipée</span>
+    </div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="w">
+    <div><b>Cuisine</b>Réfrigérateur et four</div>
+    <div><b>Climatisation</b>Dans chaque appartement</div>
+    <div><b>Wi-Fi</b>Gratuit, dans tout l'établissement</div>
+    <div><b>Terrasse</b>Espace extérieur commun</div>
+  </div>
+</div>
+
+<section id="residence">
+  <div class="w about rv">
+    <figure>
+      <img src="img/salon.jpg" alt="Le salon commun de la résidence">
+      <figcaption>Le salon commun, à l'entrée de la résidence.</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow">I — La résidence</span>
+      <h2 class="h2">Un appartement,<br>pas une chambre.</h2>
+      <p>La Résidence Georges VI occupe un immeuble de Samandin, sur la rue Oumarou Kanazoe. Douze unités, toutes meublées à leur façon, avec cuisine, salle de bain privative, télévision et climatisation.</p>
+      <p>L'idée est simple : on y prépare son dîner, on y reçoit, on y reste une semaine comme on y resterait un mois. Les appartements les plus grands accueillent quatre personnes avec deux grands lits.</p>
+      <div class="pull">« Ce n'est pas un hôtel de passage : c'est une adresse où l'on pose ses affaires. »</div>
+      <a class="btn b-out" href="#appartements">Les appartements</a>
+    </div>
+  </div>
+</section>
+
+<section class="rooms" id="appartements">
+  <div class="w rv">
+    <span class="eyebrow">II — Les appartements</span>
+    <h2 class="h2">Deux formats, douze unités.</h2>
+    <p class="lead">Les tarifs se confirment directement avec la réception, selon la durée et la période : ils ne sont pas publiés ici.</p>
+    <div class="rgrid">
+      <article class="rcard">
+        <img src="img/chambre-1.jpg" alt="Appartement avec deux grands lits">
+        <div class="in">
+          <div class="price">2 grands lits · jusqu'à 4 personnes</div>
+          <h3>L'appartement Sénior</h3>
+          <p>Deux grands lits, un coin salon et la cuisine complète. Pour une famille, deux collègues ou un long séjour à plusieurs.</p>
+          <ul><li>Cuisine</li><li>Réfrigérateur</li><li>Climatisation</li><li>Wi-Fi</li></ul>
+          <a class="btn b-forest" data-wa="Bonjour, je voudrais le tarif et la disponibilité de l'appartement Sénior (2 grands lits) à la Résidence Georges VI.">Demander le tarif</a>
+        </div>
+      </article>
+      <article class="rcard">
+        <img src="img/chambre-2.jpg" alt="Appartement avec un grand lit">
+        <div class="in">
+          <div class="price">1 grand lit · 2 personnes</div>
+          <h3>L'appartement Junior</h3>
+          <p>Un grand lit, un bureau, une armoire et la cuisine. Le format des missions de quelques nuits, ou des séjours en solo.</p>
+          <ul><li>Cuisine</li><li>Bureau</li><li>Climatisation</li><li>Wi-Fi</li></ul>
+          <a class="btn b-forest" data-wa="Bonjour, je voudrais le tarif et la disponibilité de l'appartement Junior (1 grand lit) à la Résidence Georges VI.">Demander le tarif</a>
+        </div>
+      </article>
+      <article class="rcard">
+        <img src="img/chambre-3.jpg" alt="Chambre lumineuse avec placards">
+        <div class="in">
+          <div class="price">Chaque unité est différente</div>
+          <h3>Le détail : aucune chambre ne se ressemble</h3>
+          <p>Les appartements sont meublés individuellement : couleurs, tissus et rangements changent d'une unité à l'autre. Dites-nous ce que vous préférez, nous vous orientons.</p>
+          <ul><li>Draps fournis</li><li>Douche</li><li>Télévision</li></ul>
+          <a class="btn b-out" data-wa="Bonjour, quels appartements sont disponibles à la Résidence Georges VI, et à quel tarif ?">Poser la question</a>
+        </div>
+      </article>
+      <article class="rcard">
+        <img src="img/chambre-4.jpg" alt="Grande chambre avec plusieurs lits">
+        <div class="in">
+          <div class="price">Séjours longs</div>
+          <h3>La question de la durée</h3>
+          <p>À partir de plusieurs semaines, les conditions changent. Écrivez-nous avec vos dates : la réception vous répond avec le tarif exact, sans intermédiaire.</p>
+          <ul><li>Tarif à la durée</li><li>Sans commission</li></ul>
+          <a class="btn b-forest" data-wa="Bonjour, je cherche un appartement à la Résidence Georges VI pour un séjour long. Quelles sont vos conditions ?">Écrire à la réception</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="w rv">
+    <span class="eyebrow">III — Sur place</span>
+    <h2 class="h2">L'essentiel, sans extra.</h2>
+    <div class="equip">
+      <div><b>Wi-Fi gratuit</b><p>Dans les appartements et les espaces communs.</p></div>
+      <div><b>Climatisation</b><p>Dans chaque unité, réglable.</p></div>
+      <div><b>Cuisine équipée</b><p>Réfrigérateur, four et vaisselle.</p></div>
+      <div><b>Terrasse</b><p>Un espace extérieur pour souffler le soir.</p></div>
+      <div><b>Transfert aéroport</b><p>À organiser avec la réception avant l'arrivée.</p></div>
+      <div><b>Accueil</b><p>Sur place, joignable par téléphone et WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="galerie" style="padding-top:0">
+  <div class="w rv">
+    <span class="eyebrow">IV — En images</span>
+    <h2 class="h2">Les lieux, tels quels.</h2>
+    <div class="gal" id="gal">
+      <button class="tall"><img src="img/hero.jpg" alt="Façade"></button>
+      <button><img src="img/salon.jpg" alt="Salon"></button>
+      <button><img src="img/chambre-1.jpg" alt="Appartement Sénior"></button>
+      <button><img src="img/chambre-2.jpg" alt="Appartement Junior"></button>
+      <button><img src="img/chambre-3.jpg" alt="Chambre"></button>
+      <button><img src="img/chambre-4.jpg" alt="Grande chambre"></button>
+    </div>
+  </div>
+</section>
+
+<section class="avis">
+  <div class="w rv">
+    <span class="eyebrow">V — Les clients</span>
+    <div class="avisgrid">
+      <div>
+        <div class="note">4,4<small>18 avis Google</small></div>
+        <p>Une note obtenue sur dix-huit avis seulement : c'est peu, et c'est justement pourquoi nous ne reproduisons pas les commentaires. Ils appartiennent à leurs auteurs et restent visibles sur la fiche Google de la résidence.</p>
+      </div>
+      <div class="bars" id="bars">
+        <div class="bar"><span>5 ★</span><div class="t"><i data-w="4"></i></div><span>—</span></div>
+        <div class="bar"><span>4 ★</span><div class="t"><i data-w="3"></i></div><span>—</span></div>
+        <div class="bar"><span>3 ★</span><div class="t"><i data-w="1"></i></div><span>—</span></div>
+        <div class="bar"><span>2 ★</span><div class="t"><i data-w="0"></i></div><span>—</span></div>
+        <div class="bar"><span>1 ★</span><div class="t"><i data-w="0"></i></div><span>—</span></div>
+        <p style="font-size:12px;opacity:.7">Répartition non publiée par Google sur cette fiche : les barres indiquent seulement la tendance générale des notes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reserver">
+  <div class="w rv">
+    <span class="eyebrow">VI — Réservation</span>
+    <h2 class="h2">Demander un appartement.</h2>
+    <div class="book">
+      <form class="form" id="bf">
+        <div class="f"><label for="in">Arrivée</label><input type="date" id="in" required></div>
+        <div class="f"><label for="out">Départ</label><input type="date" id="out" required></div>
+        <div class="f"><label for="p">Personnes</label><select id="p"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+        <button class="btn b-forest" type="submit">Envoyer sur WhatsApp</button>
+      </form>
+      <p class="note-b" id="note"></p>
+    </div>
+  </div>
+</section>
+
+<section id="questions" style="padding-top:0">
+  <div class="w">
+    <span class="eyebrow">VII — Questions</span>
+    <h2 class="h2">Avant de réserver.</h2>
+    <div class="faq" id="faq">
+      <div class="q"><button>Comment réserver ?<span class="pm">+</span></button><div class="a"><p>Par WhatsApp au +226 63 01 20 20, ou par téléphone. Donnez vos dates et le nombre de personnes : la réception confirme l'appartement et le tarif. Aucune commission, aucun prépaiement en ligne.</p></div></div>
+      <div class="q"><button>Quel est le tarif d'une nuit ?<span class="pm">+</span></button><div class="a"><p>Il dépend de l'appartement, de la durée et de la période. Nous ne publions pas de prix que la réception n'aurait pas confirmé : demandez-le dans votre message, il vous sera donné avant tout engagement.</p></div></div>
+      <div class="q"><button>Y a-t-il une cuisine dans les appartements ?<span class="pm">+</span></button><div class="a"><p>Oui, les appartements disposent d'une cuisine avec réfrigérateur et four, et la vaisselle est prévue.</p></div></div>
+      <div class="q"><button>À quelle heure arrive-t-on ?<span class="pm">+</span></button><div class="a"><p>L'enregistrement se fait en général entre 14 h et 22 h. Si vous arrivez plus tard, prévenez la réception : elle organise la remise des clés.</p></div></div>
+      <div class="q"><button>Comment venir de l'aéroport ?<span class="pm">+</span></button><div class="a"><p>Samandin est à quelques minutes en taxi de l'aéroport. Indiquez le plus code 8F6V+ à Ouagadougou, ou demandez à la réception d'organiser le transfert avant votre arrivée.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="acces" style="padding-top:0">
+  <div class="w rv">
+    <span class="eyebrow">VIII — Accès</span>
+    <h2 class="h2">Rue Oumarou Kanazoe, Samandin.</h2>
+    <div class="access">
+      <div class="card">
+        <dl>
+          <div class="row"><dt>Adresse</dt><dd>Rue Oumarou Kanazoe, Samandin, Ouagadougou</dd></div>
+          <div class="row"><dt>Secteur</dt><dd>Samandin, près de l'église AD</dd></div>
+          <div class="row"><dt>WhatsApp</dt><dd>+226 63 01 20 20</dd></div>
+          <div class="row"><dt>Téléphone</dt><dd>+226 63 01 20 20</dd></div>
+          <div class="row"><dt>Unités</dt><dd>12 appartements</dd></div>
+        </dl>
+      </div>
+      <div class="dark">
+        <div>
+          <b>Résidence Georges VI</b>
+          <p style="opacity:.75;margin:10px 0 0">Samandin · Ouagadougou<br>Burkina Faso</p>
+        </div>
+        <a class="btn b-ochre" href="https://www.google.com/maps/search/?api=1&query=R%C3%A9sidence+Georges+VI+Samandin+Ouagadougou&query_place_id=ChIJ2X7X1ReVLg4RDnaHxXsVJRw" target="_blank" rel="noopener">Ouvrir dans Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <div class="fc">
+      <div>
+        <b>Résidence Georges VI</b>
+        Rue Oumarou Kanazoe, Samandin, Ouagadougou.<br>
+        <a href="tel:+22663012020">+226 63 01 20 20</a><br>
+        <a data-wa="Bonjour, je vous contacte au sujet d'une réservation à la Résidence Georges VI.">Écrire sur WhatsApp</a>
+      </div>
+      <div><b>La maison</b><a href="#residence">Présentation</a><br><a href="#appartements">Appartements</a><br><a href="#galerie">Galerie</a></div>
+      <div><b>Réserver</b><a href="#reserver">Demande</a><br><a href="#acces">Accès</a><br><a href="#questions">Questions</a></div>
+    </div>
+    <div class="legal">
+      <span>Maquette de démonstration réalisée pour la Résidence Georges VI. Photos appartenant à l'établissement ; tarifs et disponibilités à confirmer par la réception.</span>
+      <span>© 2026</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="w" data-wa="Bonjour, je voudrais réserver un appartement à la Résidence Georges VI.">WhatsApp</a>
+  <a class="t" href="tel:+22663012020">Appeler</a>
+</div>
+
+<div class="lb" id="lb">
+  <button class="x" id="lx">×</button><button class="p" id="lp">‹</button>
+  <img id="li" src="" alt=""><button class="n" id="ln">›</button>
+</div>
+
+<script>
+var WA="22663012020";
+function link(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t);}
+document.querySelectorAll("[data-wa]").forEach(function(e){e.href=link(e.getAttribute("data-wa"));e.target="_blank";e.rel="noopener";});
+var b=document.getElementById("burger"),m=document.getElementById("mob");
+b.addEventListener("click",function(){m.classList.toggle("on");});
+m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){m.classList.remove("on");});});
+var faq=document.getElementById("faq");
+faq.querySelectorAll(".q").forEach(function(q){
+  var btn=q.querySelector("button"),a=q.querySelector(".a");
+  btn.addEventListener("click",function(){
+    var was=q.classList.contains("on");
+    faq.querySelectorAll(".q").forEach(function(o){o.classList.remove("on");o.querySelector(".a").style.maxHeight=null;});
+    if(!was){q.classList.add("on");a.style.maxHeight=a.scrollHeight+"px";}
+  });
+});
+function iso(d){return d.toISOString().slice(0,10);}
+var din=document.getElementById("in"),dout=document.getElementById("out");
+var t0=new Date();din.min=iso(t0);din.value=iso(t0);
+var t1=new Date(t0.getTime()+86400000);dout.min=iso(t1);dout.value=iso(t1);
+function fr(v){if(!v)return"";var p=v.split("-");return p[2]+"/"+p[1]+"/"+p[0];}
+function nights(){return Math.round((new Date(dout.value)-new Date(din.value))/86400000);}
+function note(){var n=nights(),el=document.getElementById("note");
+ if(!isFinite(n)||n<1){el.textContent="Choisissez une date de départ après l'arrivée.";return;}
+ el.textContent=n+(n>1?" nuits":" nuit")+" du "+fr(din.value)+" au "+fr(dout.value)+". Le message part sur WhatsApp, déjà rédigé.";}
+din.addEventListener("change",function(){var n=new Date(din.value);n.setDate(n.getDate()+1);dout.min=iso(n);if(new Date(dout.value)<=new Date(din.value))dout.value=iso(n);note();});
+dout.addEventListener("change",note);note();
+document.getElementById("bf").addEventListener("submit",function(e){
+ e.preventDefault();var n=nights();
+ if(!isFinite(n)||n<1){note();return;}
+ var msg="Bonjour Résidence Georges VI, je souhaite réserver. Arrivée le "+fr(din.value)+", départ le "+fr(dout.value)+" ("+n+(n>1?" nuits":" nuit")+"), "+document.getElementById("p").value+" personne(s). Pouvez-vous confirmer la disponibilité et le tarif ? Merci.";
+ window.open(link(msg),"_blank");
+});
+var imgs=Array.prototype.slice.call(document.querySelectorAll("#gal img"));
+var lb=document.getElementById("lb"),li=document.getElementById("li"),k=0;
+imgs.forEach(function(im,i){im.parentElement.addEventListener("click",function(){k=i;show();lb.classList.add("on");});});
+function show(){li.src=imgs[k].src;li.alt=imgs[k].alt;}
+document.getElementById("lx").addEventListener("click",function(){lb.classList.remove("on");});
+document.getElementById("lp").addEventListener("click",function(){k=(k-1+imgs.length)%imgs.length;show();});
+document.getElementById("ln").addEventListener("click",function(){k=(k+1)%imgs.length;show();});
+lb.addEventListener("click",function(e){if(e.target===lb)lb.classList.remove("on");});
+document.addEventListener("keydown",function(e){if(!lb.classList.contains("on"))return;
+ if(e.key==="Escape")lb.classList.remove("on");
+ if(e.key==="ArrowLeft")document.getElementById("lp").click();
+ if(e.key==="ArrowRight")document.getElementById("ln").click();});
+var io=new IntersectionObserver(function(en){en.forEach(function(e){
+ if(!e.isIntersecting)return;
+ if(e.target.classList.contains("rv"))e.target.classList.add("in");
+ if(e.target.id==="bars")e.target.querySelectorAll(".t i").forEach(function(x){x.style.width=(x.getAttribute("data-w")/4*100)+"%";});
+});},{threshold:.15});
+document.querySelectorAll(".rv, #bars").forEach(function(e){io.observe(e);});
+</script>
+</body>
+</html>
